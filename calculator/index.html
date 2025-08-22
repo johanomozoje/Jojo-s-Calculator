@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module" src="./index.js" defer></script>
+    <style>
+      body {
+        background-image: linear-gradient(to right, #000000, #ead2d2);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen flex items-center justify-center p-4">
+    <div
+      class="backdrop-blur-md bg-white/30 border border-white/20 shadow-2xl rounded-3xl p-6 w-full max-w-sm"
+    >
+      <h1
+        class="text-2xl font-bold text-center text-black mb-4 italic tracking-wide"
+      >
+        JOJO'S Calculator
+      </h1>
+
+      <input
+        id="display"
+        type="text"
+        placeholder="0"
+        disabled
+        class="w-full h-16 text-right text-3xl px-4 mb-5 bg-white/60 rounded-3xl border border-gray-300 shadow-inner outline-none"
+      />
+
+      <div class="grid grid-cols-4 gap-3">
+        <button
+          id="buttonClear"
+          class="h-14 text-xl bg-red-500 hover:bg-red-600 text-white font-semibold rounded-3xl shadow-md transition duration-150"
+        >
+          AC
+        </button>
+        <button
+          id="buttonDelete"
+          class="h-14 text-xl bg-gray-600 hover:bg-gray-700 text-white font-semibold rounded-3xl shadow-md transition duration-150"
+        >
+          CE
+        </button>
+        <button
+          id="buttonPercent"
+          class="h-14 text-xl bg-gray-500 hover:bg-gray-600 text-white font-semibold rounded-3xl shadow-md transition duration-150"
+        >
+          %
+        </button>
+        <button
+          id="buttonDivide"
+          class="h-14 text-xl bg-gray-500 hover:bg-gray-600 text-white font-bold rounded-3xl shadow-lg transition duration-150"
+        >
+          ÷
+        </button>
+
+        <button
+          id="button7"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          7
+        </button>
+        <button
+          id="button8"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          8
+        </button>
+        <button
+          id="button9"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          9
+        </button>
+        <button
+          id="buttonMultiply"
+          class="h-14 text-xl bg-gray-500 hover:bg-gray-300 text-white font-bold rounded-3xl shadow-lg transition duration-150"
+        >
+          ×
+        </button>
+
+        <button
+          id="button4"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          4
+        </button>
+        <button
+          id="button5"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          5
+        </button>
+        <button
+          id="button6"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          6
+        </button>
+        <button
+          id="buttonMinus"
+          class="h-14 text-xl bg-gray-500 hover:bg-gray-600 text-white font-bold rounded-3xl shadow-lg transition duration-150"
+        >
+          -
+        </button>
+
+        <button
+          id="button1"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          1
+        </button>
+        <button
+          id="button2"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          2
+        </button>
+        <button
+          id="button3"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          3
+        </button>
+        <button
+          id="buttonAdd"
+          class="h-14 text-xl bg-gray-500 hover:bg-gray-600 text-white font-bold rounded-3xl shadow-lg transition duration-150"
+        >
+          +
+        </button>
+
+        <button
+          id="button0"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150 col-span-2"
+        >
+          0
+        </button>
+        <button
+          id="buttonDot"
+          class="h-14 text-xl bg-white/80 text-gray-900 font-semibold rounded-3xl shadow-md hover:bg-white transition duration-150"
+        >
+          .
+        </button>
+        <button
+          id="buttonEqual"
+          class="h-14 text-xl bg-green-500 hover:bg-green-600 text-white font-bold rounded-3xl shadow-lg transition duration-150"
+        >
+          =
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
